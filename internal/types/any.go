@@ -13,7 +13,7 @@ func (*Any) Accepts(ale.Type) bool {
 	return true
 }
 
-func (a *Any) Equal(other ale.Type) bool {
+func (*Any) Equal(other ale.Type) bool {
 	_, ok := other.(*Any)
 	return ok
 }

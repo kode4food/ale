@@ -123,7 +123,7 @@ func (l *List) ElementAt(index int) (ale.Value, bool) {
 	return e.Car(), true
 }
 
-func (l *List) CheckArity(argc int) error {
+func (*List) CheckArity(argc int) error {
 	return CheckRangedArity(1, 2, argc)
 }
 

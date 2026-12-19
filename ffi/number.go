@@ -93,7 +93,7 @@ func (uintWrapper[_]) Wrap(_ *Context, v reflect.Value) (ale.Value, error) {
 	return (*data.BigInt)(bi), nil
 }
 
-func (w uintWrapper[T]) Unwrap(v ale.Value) (reflect.Value, error) {
+func (uintWrapper[T]) Unwrap(v ale.Value) (reflect.Value, error) {
 	switch i := v.(type) {
 	case data.Integer:
 		if i < 0 {

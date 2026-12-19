@@ -53,7 +53,7 @@ func (w *channelWrapper) Wrap(_ *Context, v reflect.Value) (ale.Value, error) {
 	}
 }
 
-func (w *channelWrapper) makeClose(v reflect.Value) data.Procedure {
+func (*channelWrapper) makeClose(v reflect.Value) data.Procedure {
 	return data.MakeProcedure(func(...ale.Value) ale.Value {
 		v.Close()
 		return data.Null

@@ -21,13 +21,13 @@ func wrapDataValue(_ reflect.Type) (Wrapper, error) {
 	return valueWrapper{}, nil
 }
 
-func (d valueWrapper) Wrap(_ *Context, v reflect.Value) (ale.Value, error) {
+func (valueWrapper) Wrap(_ *Context, v reflect.Value) (ale.Value, error) {
 	if v, ok := v.Interface().(ale.Value); ok {
 		return v, nil
 	}
 	return nil, ErrMustImplementValue
 }
 
-func (d valueWrapper) Unwrap(v ale.Value) (reflect.Value, error) {
+func (valueWrapper) Unwrap(v ale.Value) (reflect.Value, error) {
 	return reflect.ValueOf(v), nil
 }

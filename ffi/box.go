@@ -26,11 +26,11 @@ const (
 	ErrValueMustBeBoxed = "value must be a boxed value"
 )
 
-func (b boxedWrapper[T]) Wrap(_ *Context, v reflect.Value) (ale.Value, error) {
+func (boxedWrapper[T]) Wrap(_ *Context, v reflect.Value) (ale.Value, error) {
 	return &Boxed[T]{Value: v}, nil
 }
 
-func (b boxedWrapper[T]) Unwrap(v ale.Value) (reflect.Value, error) {
+func (boxedWrapper[T]) Unwrap(v ale.Value) (reflect.Value, error) {
 	if box, ok := v.(*Boxed[T]); ok {
 		return box.Value, nil
 	}

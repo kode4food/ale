@@ -112,11 +112,11 @@ func (w *sliceWrapper) unwrapUncounted(in data.Sequence) (reflect.Value, error) 
 	return out, nil
 }
 
-func (w *byteSliceWrapper) Wrap(_ *Context, v reflect.Value) (ale.Value, error) {
+func (*byteSliceWrapper) Wrap(_ *Context, v reflect.Value) (ale.Value, error) {
 	m := v.Interface().([]byte)
 	return data.Bytes(m), nil
 }
 
-func (w *byteSliceWrapper) Unwrap(v ale.Value) (reflect.Value, error) {
+func (*byteSliceWrapper) Unwrap(v ale.Value) (reflect.Value, error) {
 	return asValueOf[[]byte](v)
 }

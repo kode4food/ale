@@ -35,7 +35,7 @@ func (b Bool) Call(...ale.Value) ale.Value {
 	return b
 }
 
-func (b Bool) CheckArity(int) error {
+func (Bool) CheckArity(int) error {
 	return nil
 }
 

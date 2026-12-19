@@ -226,7 +226,7 @@ func (o *Object) IsEmpty() bool {
 	return o == nil
 }
 
-func (o *Object) CheckArity(argc int) error {
+func (*Object) CheckArity(argc int) error {
 	return CheckRangedArity(1, 2, argc)
 }
 

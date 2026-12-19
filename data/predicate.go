@@ -42,7 +42,7 @@ func (t *TypePredicate) Call(args ...ale.Value) ale.Value {
 	return Bool(t.typ.Accepts(other))
 }
 
-func (t *TypePredicate) CheckArity(argc int) error {
+func (*TypePredicate) CheckArity(argc int) error {
 	return CheckFixedArity(1, argc)
 }
 

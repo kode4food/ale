@@ -145,7 +145,7 @@ func (m Matchers) Error() Matchers {
 	})
 }
 
-func (i *Include) Equal(other ale.Value) bool {
+func (*Include) Equal(other ale.Value) bool {
 	_, ok := other.(*Include)
 	return ok
 }

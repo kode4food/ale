@@ -198,11 +198,11 @@ func (p *parser) nonDotted(endToken lex.TokenType, missingErr error) (data.Vecto
 	}
 }
 
-func (p *parser) error(err error) error {
+func (*parser) error(err error) error {
 	return err
 }
 
-func (p *parser) errorf(err error, a ...any) error {
+func (*parser) errorf(err error, a ...any) error {
 	return fmt.Errorf("%w: %s", err, fmt.Sprint(a...))
 }
 

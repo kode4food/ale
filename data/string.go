@@ -152,7 +152,7 @@ func (s String) callRange(idx, end int) ale.Value {
 	panic(fmt.Errorf(ErrInvalidIndexes, idx, end))
 }
 
-func (s String) CheckArity(argc int) error {
+func (String) CheckArity(argc int) error {
 	return CheckRangedArity(1, 2, argc)
 }
 

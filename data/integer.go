@@ -164,7 +164,7 @@ func (l Integer) Call(args ...ale.Value) ale.Value {
 	return res
 }
 
-func (l Integer) CheckArity(argc int) error {
+func (Integer) CheckArity(argc int) error {
 	return CheckRangedArity(1, 2, argc)
 }
 

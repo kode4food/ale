@@ -53,7 +53,7 @@ func (p *Promise) Call(...ale.Value) ale.Value {
 	return p.result.(ale.Value)
 }
 
-func (p *Promise) CheckArity(c int) error {
+func (*Promise) CheckArity(c int) error {
 	return data.CheckFixedArity(0, c)
 }
 

@@ -170,7 +170,7 @@ func (w *Wrapper) ExpectProgrammerError(errStr string) {
 }
 
 // MustGet retrieves a Value from a Mapped or explodes
-func (w *Wrapper) MustGet(m data.Mapped, k ale.Value) ale.Value {
+func (*Wrapper) MustGet(m data.Mapped, k ale.Value) ale.Value {
 	if v, ok := m.Get(k); ok {
 		return v
 	}
@@ -185,7 +185,7 @@ func (w *Wrapper) mustMakeString(val any) string {
 	return res
 }
 
-func (w *Wrapper) makeString(val any) (string, error) {
+func (*Wrapper) makeString(val any) (string, error) {
 	switch val := val.(type) {
 	case string:
 		return val, nil

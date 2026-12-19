@@ -28,7 +28,7 @@ func wrapMarshaled(t reflect.Type) (Wrapper, error) {
 	}, nil
 }
 
-func (w *marshaledWrapper) Wrap(_ *Context, v reflect.Value) (ale.Value, error) {
+func (*marshaledWrapper) Wrap(_ *Context, v reflect.Value) (ale.Value, error) {
 	m := v.Interface().(encoding.TextMarshaler)
 	s, err := m.MarshalText()
 	if err != nil {

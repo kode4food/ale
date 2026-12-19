@@ -47,7 +47,7 @@ func (p *Procedure) Call(values ...ale.Value) ale.Value {
 }
 
 // CheckArity performs a compile-time arity check for the Procedure
-func (p *Procedure) CheckArity(int) error {
+func (*Procedure) CheckArity(int) error {
 	return nil
 }
 

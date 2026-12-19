@@ -110,7 +110,7 @@ func (v Vector) IndexOf(val ale.Value) (int, bool) {
 	return i, i != -1
 }
 
-func (v Vector) CheckArity(argc int) error {
+func (Vector) CheckArity(argc int) error {
 	return CheckRangedArity(1, 2, argc)
 }
 

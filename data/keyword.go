@@ -33,7 +33,7 @@ func (k Keyword) Call(args ...ale.Value) ale.Value {
 	return res
 }
 
-func (k Keyword) CheckArity(argc int) error {
+func (Keyword) CheckArity(argc int) error {
 	return CheckRangedArity(1, 2, argc)
 }
 

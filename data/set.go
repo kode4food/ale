@@ -208,7 +208,7 @@ func (s *Set) IsEmpty() bool {
 	return s == nil
 }
 
-func (s *Set) CheckArity(argc int) error {
+func (*Set) CheckArity(argc int) error {
 	return CheckRangedArity(1, 2, argc)
 }
 

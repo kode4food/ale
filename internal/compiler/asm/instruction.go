@@ -94,7 +94,7 @@ func (e *Encoder) getToOperandFor(ao isa.ActOn) asmToOperand {
 	}
 }
 
-func (e *Encoder) makeNameToWord() asmToOperand {
+func (*Encoder) makeNameToWord() asmToOperand {
 	return wrapToOperandError(ErrUnexpectedName,
 		func(e *Encoder, val ale.Value) (isa.Operand, error) {
 			if v, ok := e.resolveEncoderArg(val); ok {
@@ -112,7 +112,7 @@ func (e *Encoder) makeNameToWord() asmToOperand {
 	)
 }
 
-func (e *Encoder) makeLabelToWord() asmToOperand {
+func (*Encoder) makeLabelToWord() asmToOperand {
 	return wrapToOperandError(ErrUnexpectedLabel,
 		func(e *Encoder, val ale.Value) (isa.Operand, error) {
 			if v, ok := e.resolveEncoderArg(val); ok {
